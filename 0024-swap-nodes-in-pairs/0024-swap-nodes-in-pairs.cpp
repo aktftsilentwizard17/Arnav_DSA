@@ -11,22 +11,12 @@
 class Solution {
 public:
     ListNode* swapPairs(ListNode* head) {
-        // base case
-        if(head==nullptr||head->next==nullptr){
-            return head;
-        }
+        if(!head||!head->next) return head;
 
-        // choices
-        ListNode* firstnode=head;
-        ListNode* secondnode=head->next;
+        ListNode* temp = head->next;
+        head->next = swapPairs(temp->next);
+        temp->next = head;
 
-        // recursive call, common method for linked lists problems is to call rest of the list first
-        ListNode* restoflist = swapPairs(secondnode->next);
-
-        //backtrack/unwind stack
-        firstnode->next=restoflist;
-        secondnode->next=firstnode;
-
-        return secondnode;
+        return temp;
     }
 };
