@@ -256,6 +256,7 @@
 | [0189-rotate-array](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0202-happy-number) |
 | [0204-count-primes](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0204-count-primes) |
+| [0223-rectangle-area](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0223-rectangle-area) |
 | [0263-ugly-number](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0263-ugly-number) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -793,5 +794,6 @@
 ## Geometry
 |  |
 | ------- |
+| [0223-rectangle-area](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0223-rectangle-area) |
 | [0836-rectangle-overlap](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0836-rectangle-overlap) |
 <!---LeetCode Topics End-->
