@@ -11,24 +11,25 @@
 class Solution {
 public:
     ListNode* partition(ListNode* head, int x) {
+        // dummy node
         ListNode slist(0,nullptr);
         ListNode blist(0,nullptr);
         ListNode* small = &slist;
         ListNode* big = &blist;
 
-        while(head!=nullptr){
+        while(head){
             if(head->val<x){
-                small->next=head; //attach to small list
+                small->next=head;
                 small=small->next;
             }
             else{
-                big->next=head; //attach to big list
+                big->next=head;
                 big=big->next;
             }
             head=head->next;
         }
 
-        small->next=blist.next; //head
+        small->next=blist.next;//head
         big->next=nullptr;
         return slist.next;
     }
