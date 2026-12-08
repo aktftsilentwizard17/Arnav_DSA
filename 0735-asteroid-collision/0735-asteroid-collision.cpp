@@ -2,20 +2,24 @@ class Solution {
 public:
     vector<int> asteroidCollision(vector<int>& asteroids) {
         vector<int> st;
-        for (int i = 0; i < asteroids.size(); i++) {
+        for(int ast:asteroids){
             bool destroyed = false;
-            while (!st.empty() && st.back() > 0 && asteroids[i] < 0) {
-                if (st.back() < abs(asteroids[i])) {
-                    st.pop_back(); // Top asteroid explodes, continue checking against next in stack
-                    continue;
-                } else if (st.back() == abs(asteroids[i])) {
-                    st.pop_back(); // Both asteroids explode
+            while(!st.empty()&&st.back()>0&&ast<0){
+                if(st.back()<abs(ast)){
+                    st.pop_back();
                 }
-                destroyed = true; // Current asteroid explodes
-                break;
+                else if(st.back()==abs(ast)){
+                    st.pop_back();
+                    destroyed=true;
+                    break;
+                }
+                else{
+                    destroyed=true;
+                    break;
+                }
             }
-            if (!destroyed) {
-                st.push_back(asteroids[i]);
+            if(!destroyed){
+                st.push_back(ast);
             }
         }
         return st;
