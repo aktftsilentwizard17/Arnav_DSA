@@ -104,6 +104,7 @@
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0084-largest-rectangle-in-histogram](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0085-maximal-rectangle) |
+| [0090-subsets-ii](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0090-subsets-ii) |
 | [0118-pascals-triangle](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0119-pascals-triangle-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -342,6 +343,7 @@
 | ------- |
 | [0078-subsets](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0078-subsets) |
 | [0089-gray-code](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0089-gray-code) |
+| [0090-subsets-ii](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0090-subsets-ii) |
 | [0190-reverse-bits](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0190-reverse-bits) |
 | [0191-number-of-1-bits](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0191-number-of-1-bits) |
 | [0201-bitwise-and-of-numbers-range](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0201-bitwise-and-of-numbers-range) |
@@ -563,6 +565,7 @@
 | [0077-combinations](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0077-combinations) |
 | [0078-subsets](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0078-subsets) |
 | [0089-gray-code](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0089-gray-code) |
+| [0090-subsets-ii](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0090-subsets-ii) |
 | [0401-binary-watch](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0401-binary-watch) |
 | [0784-letter-case-permutation](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0784-letter-case-permutation) |
 ## Trie
