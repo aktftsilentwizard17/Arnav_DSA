@@ -12,13 +12,13 @@
 class Solution {
 public:
     int kthSmallest(TreeNode* root, int k) {
-        int cnt = 0;
-        int ans;
+        int ans,cnt=0;
         solve(root,cnt,ans,k);
         return ans;
     }
     void solve(TreeNode* root,int &cnt,int &ans,int k){
         if(root==NULL) return;
+        //go by inorder traversal so that automatic sorted order
         solve(root->left,cnt,ans,k);
         cnt++;
         if(cnt==k){
