@@ -22,6 +22,7 @@
 | [0389-find-the-difference](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0389-find-the-difference) |
 | [0392-is-subsequence](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0392-is-subsequence) |
 | [0394-decode-string](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0394-decode-string) |
+| [0402-remove-k-digits](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0402-remove-k-digits) |
 | [0678-valid-parenthesis-string](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0678-valid-parenthesis-string) |
 | [0692-top-k-frequent-words](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0692-top-k-frequent-words) |
 | [0784-letter-case-permutation](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0784-letter-case-permutation) |
@@ -63,6 +64,7 @@
 | [0232-implement-queue-using-stacks](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0232-implement-queue-using-stacks) |
 | [0234-palindrome-linked-list](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0234-palindrome-linked-list) |
 | [0394-decode-string](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0394-decode-string) |
+| [0402-remove-k-digits](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0402-remove-k-digits) |
 | [0496-next-greater-element-i](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0496-next-greater-element-i) |
 | [0678-valid-parenthesis-string](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0678-valid-parenthesis-string) |
 | [0735-asteroid-collision](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0735-asteroid-collision) |
@@ -495,6 +497,7 @@
 | ------- |
 | [0011-container-with-most-water](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0011-container-with-most-water) |
 | [0135-candy](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0135-candy) |
+| [0402-remove-k-digits](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0402-remove-k-digits) |
 | [0410-split-array-largest-sum](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0410-split-array-largest-sum) |
 | [0455-assign-cookies](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0455-assign-cookies) |
 | [0678-valid-parenthesis-string](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0678-valid-parenthesis-string) |
@@ -705,6 +708,7 @@
 | [0042-trapping-rain-water](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0042-trapping-rain-water) |
 | [0084-largest-rectangle-in-histogram](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0085-maximal-rectangle) |
+| [0402-remove-k-digits](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0402-remove-k-digits) |
 | [0496-next-greater-element-i](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0496-next-greater-element-i) |
 | [0739-daily-temperatures](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0739-daily-temperatures) |
 | [0907-sum-of-subarray-minimums](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0907-sum-of-subarray-minimums) |
