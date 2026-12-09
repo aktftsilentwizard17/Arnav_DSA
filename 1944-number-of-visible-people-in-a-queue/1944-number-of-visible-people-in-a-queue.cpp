@@ -1,14 +1,18 @@
 class Solution {
 public:
-    vector<int> canSeePersonsCount(vector<int>& A) {
-        int n = A.size();
-        vector<int> res(n), stack;
-        for (int i = 0; i < n; ++i) {
-            while (!stack.empty() && A[stack.back()] <= A[i])
-                res[stack.back()]++, stack.pop_back();
-            if (!stack.empty())
-                res[stack.back()]++;
-            stack.push_back(i);
+    vector<int> canSeePersonsCount(vector<int>& arr) {
+        int n = arr.size();
+        vector<int> res(n);
+        vector<int> st;
+        for(int i=0;i<n;i++){
+            while(!st.empty()&&arr[st.back()]<=arr[i]){
+                res[st.back()]++;
+                st.pop_back();
+            }
+            if(!st.empty()){
+                res[st.back()]++;
+            }
+            st.push_back(i);
         }
         return res;
     }
