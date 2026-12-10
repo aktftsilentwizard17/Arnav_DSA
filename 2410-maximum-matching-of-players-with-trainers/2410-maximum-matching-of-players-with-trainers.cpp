@@ -1,17 +1,16 @@
 class Solution {
 public:
     int matchPlayersAndTrainers(vector<int>& players, vector<int>& trainers) {
-        int n = players.size();
-        int m = trainers.size();
-        int l=0,r=0;
+        //greedy
         sort(players.begin(),players.end());
         sort(trainers.begin(),trainers.end());
-        while(l<n&&r<m){
-            if(players[l]<=trainers[r]){
-                l++;
+        int i=0,j=0;
+        while(i<players.size()&&j<trainers.size()){
+            if(players[i]<=trainers[j]){
+                i++;
             }
-            r++;
-        }
-        return l;        
+            j++;
+        }     
+        return i;
     }
 };
