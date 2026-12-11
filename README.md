@@ -102,6 +102,7 @@
 | [0048-rotate-image](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0048-rotate-image) |
 | [0053-maximum-subarray](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0054-spiral-matrix) |
+| [0055-jump-game](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0055-jump-game) |
 | [0056-merge-intervals](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0056-merge-intervals) |
 | [0057-insert-interval](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0057-insert-interval) |
 | [0059-spiral-matrix-ii](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0059-spiral-matrix-ii) |
@@ -325,6 +326,7 @@
 | [0032-longest-valid-parentheses](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0032-longest-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0053-maximum-subarray) |
+| [0055-jump-game](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0055-jump-game) |
 | [0070-climbing-stairs](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0070-climbing-stairs) |
 | [0085-maximal-rectangle](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0085-maximal-rectangle) |
 | [0118-pascals-triangle](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0118-pascals-triangle) |
@@ -505,6 +507,7 @@
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0011-container-with-most-water) |
+| [0055-jump-game](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0055-jump-game) |
 | [0135-candy](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0135-candy) |
 | [0402-remove-k-digits](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0402-remove-k-digits) |
 | [0410-split-array-largest-sum](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0410-split-array-largest-sum) |
