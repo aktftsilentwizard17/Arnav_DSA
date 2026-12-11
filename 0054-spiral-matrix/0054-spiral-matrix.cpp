@@ -2,6 +2,7 @@ class Solution {
 public:
     vector<int> spiralOrder(vector<vector<int>>& matrix) {
         int m=matrix.size(),n=matrix[0].size();
+        //define starting and ending rows and columns
         int srow=0,erow=m-1,scol=0,ecol=n-1;
         vector<int> ans;
         //corner case included to break out of one of side loops for odd size matrices, so that each overlapping boundary points at same elements
