@@ -70,6 +70,7 @@
 | [0234-palindrome-linked-list](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0234-palindrome-linked-list) |
 | [0394-decode-string](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0394-decode-string) |
 | [0402-remove-k-digits](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0402-remove-k-digits) |
+| [0456-132-pattern](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0456-132-pattern) |
 | [0496-next-greater-element-i](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0496-next-greater-element-i) |
 | [0678-valid-parenthesis-string](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0678-valid-parenthesis-string) |
 | [0735-asteroid-collision](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0735-asteroid-collision) |
@@ -146,6 +147,7 @@
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0454-4sum-ii](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0454-4sum-ii) |
 | [0455-assign-cookies](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0455-assign-cookies) |
+| [0456-132-pattern](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0456-132-pattern) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0485-max-consecutive-ones](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0485-max-consecutive-ones) |
 | [0496-next-greater-element-i](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0496-next-greater-element-i) |
@@ -508,6 +510,7 @@
 | [0240-search-a-2d-matrix-ii](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0240-search-a-2d-matrix-ii) |
 | [0278-first-bad-version](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0278-first-bad-version) |
 | [0410-split-array-largest-sum](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0410-split-array-largest-sum) |
+| [0456-132-pattern](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0456-132-pattern) |
 | [0540-single-element-in-a-sorted-array](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0540-single-element-in-a-sorted-array) |
 | [0633-sum-of-square-numbers](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0633-sum-of-square-numbers) |
 | [0704-binary-search](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0704-binary-search) |
@@ -750,6 +753,7 @@
 | [0084-largest-rectangle-in-histogram](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0085-maximal-rectangle) |
 | [0402-remove-k-digits](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0402-remove-k-digits) |
+| [0456-132-pattern](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0456-132-pattern) |
 | [0496-next-greater-element-i](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0496-next-greater-element-i) |
 | [0739-daily-temperatures](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0739-daily-temperatures) |
 | [0907-sum-of-subarray-minimums](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0907-sum-of-subarray-minimums) |
@@ -900,4 +904,8 @@
 |  |
 | ------- |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
+## Ordered Set
+|  |
+| ------- |
+| [0456-132-pattern](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0456-132-pattern) |
 <!---LeetCode Topics End-->
