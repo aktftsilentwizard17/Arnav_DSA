@@ -1,25 +1,17 @@
 class Solution {
 public:
-    string removeKdigits(string num, int k) {
-        string res = ""; 
-        
-        for (char c : num) {
-            while (!res.empty() && k > 0 && res.back() > c) {
-                res.pop_back();
+    string removeKdigits(string num, int k){
+        //monotonic stack for forming the smallest number
+        string st = ""; 
+        for(char c:num){
+            while(!st.empty()&&st.back()>c){
+                st.pop_back();
                 k--;
             }
-            
-            // Avoid adding leading zeros
-            if (!res.empty() || c != '0') {
-                res.push_back(c);
+            if(!st.empty()||c!='0'){
+                st.push_back(c);
             }
         }
-        
-        while (!res.empty() && k > 0) {
-            res.pop_back();
-            k--;
-        }
-        
-        return res.empty() ? "0" : res;
+        return st;
     }
 };
