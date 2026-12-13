@@ -102,6 +102,7 @@
 | [0035-search-insert-position](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0035-search-insert-position) |
 | [0039-combination-sum](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0039-combination-sum) |
 | [0042-trapping-rain-water](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0042-trapping-rain-water) |
+| [0045-jump-game-ii](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0045-jump-game-ii) |
 | [0046-permutations](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0046-permutations) |
 | [0048-rotate-image](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0048-rotate-image) |
 | [0053-maximum-subarray](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0053-maximum-subarray) |
@@ -335,6 +336,7 @@
 | [0022-generate-parentheses](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0032-longest-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0042-trapping-rain-water) |
+| [0045-jump-game-ii](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0045-jump-game-ii) |
 | [0053-maximum-subarray](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0055-jump-game) |
 | [0070-climbing-stairs](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0070-climbing-stairs) |
@@ -518,6 +520,7 @@
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0011-container-with-most-water) |
+| [0045-jump-game-ii](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0055-jump-game) |
 | [0134-gas-station](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0134-gas-station) |
 | [0135-candy](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0135-candy) |
