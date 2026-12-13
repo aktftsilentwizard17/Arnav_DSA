@@ -1,28 +1,27 @@
 class Solution {
 private:
-    const int MOD = 1e9+7;
-    long long modpow(long long x,long long n){
-        x=x%MOD;
-        long long ans = 1;
-
-        while(n>0){
-            if(n&1){ //odd power
-            ans=(ans*x)%MOD;
+    const int mod = 1e9+7;
+    long long power(long long base, long long exp){
+        //using binary exponentiation to avoid TLE
+        base=base%mod;
+        long long res = 1;
+        while(exp>0){
+            if(exp%2==1){
+                res=(res*base)%mod;
             }
-            x=(x*x)%MOD;
-            n>>=1; // same as n=n/2
+            base=(base*base)%mod;
+            exp/=2;
         }
-
-        return ans;
+        return res;
     }
 public:
     int countGoodNumbers(long long n) {
-        long long even = (n+1)/2;
-        long long odd = n/2;
+        long long evenpos = (n+1)/2;
+        long long oddpos = n/2;
 
-        long long wayseven = modpow(5,even);
-        long long waysodd = modpow(4,odd);
-
-        return (wayseven*waysodd)%MOD;
+        //basic combinatorics
+        long long evenways = power(5,evenpos);
+        long long oddways = power(4,oddpos);
+        return (evenways*oddways)%mod;
     }
 };
