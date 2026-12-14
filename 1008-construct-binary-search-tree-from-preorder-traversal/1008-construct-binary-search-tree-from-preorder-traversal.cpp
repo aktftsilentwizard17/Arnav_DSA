@@ -15,10 +15,11 @@ private:
         if(i==preorder.size()||preorder[i]>bound){
             return nullptr;
         }
-        TreeNode* root = new TreeNode(preorder[i++]);
-        root->left=build(preorder,i,root->val);
-        root->right=build(preorder,i,bound);
-        return root;
+        TreeNode* node = new TreeNode(preorder[i]);
+        i++;
+        node->left=build(preorder,i,node->val);
+        node->right=build(preorder,i,bound);
+        return node;
     }
 public:
     TreeNode* bstFromPreorder(vector<int>& preorder) {
