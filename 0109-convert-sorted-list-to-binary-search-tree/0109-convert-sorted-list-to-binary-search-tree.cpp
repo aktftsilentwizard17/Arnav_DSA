@@ -31,8 +31,8 @@ public:
         TreeNode* root = new TreeNode(curr->val);
         root->left=leftchild;
         curr=curr->next;
-
         root->right=build(mid+1,right);
+        
         return root;
     }
     TreeNode* sortedListToBST(ListNode* head) {
