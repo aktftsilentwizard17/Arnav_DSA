@@ -251,6 +251,7 @@
 | [0202-happy-number](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0202-happy-number) |
 | [0234-palindrome-linked-list](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0234-palindrome-linked-list) |
 | [0283-move-zeroes](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0283-move-zeroes) |
+| [0295-find-median-from-data-stream](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0295-find-median-from-data-stream) |
 | [0392-is-subsequence](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0392-is-subsequence) |
 | [0455-assign-cookies](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0455-assign-cookies) |
 | [0524-longest-word-in-dictionary-through-deleting](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0524-longest-word-in-dictionary-through-deleting) |
@@ -483,6 +484,7 @@
 | [0169-majority-element](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0215-kth-largest-element-in-an-array) |
 | [0229-majority-element-ii](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0229-majority-element-ii) |
+| [0295-find-median-from-data-stream](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0295-find-median-from-data-stream) |
 | [0347-top-k-frequent-elements](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0347-top-k-frequent-elements) |
 | [0389-find-the-difference](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0389-find-the-difference) |
 | [0435-non-overlapping-intervals](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0435-non-overlapping-intervals) |
@@ -626,6 +628,7 @@
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0023-merge-k-sorted-lists) |
 | [0215-kth-largest-element-in-an-array](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0215-kth-largest-element-in-an-array) |
+| [0295-find-median-from-data-stream](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0295-find-median-from-data-stream) |
 | [0347-top-k-frequent-elements](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0347-top-k-frequent-elements) |
 | [0621-task-scheduler](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0621-task-scheduler) |
 | [0692-top-k-frequent-words](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0692-top-k-frequent-words) |
@@ -733,6 +736,7 @@
 | [0155-min-stack](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0155-min-stack) |
 | [0225-implement-stack-using-queues](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0232-implement-queue-using-stacks) |
+| [0295-find-median-from-data-stream](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0295-find-median-from-data-stream) |
 | [0460-lfu-cache](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0460-lfu-cache) |
 | [0622-design-circular-queue](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0622-design-circular-queue) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0703-kth-largest-element-in-a-stream) |
@@ -961,6 +965,7 @@
 ## Data Stream
 |  |
 | ------- |
+| [0295-find-median-from-data-stream](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0295-find-median-from-data-stream) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0703-kth-largest-element-in-a-stream) |
 ## K-D Tree
 |  |
