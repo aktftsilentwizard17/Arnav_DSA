@@ -175,6 +175,7 @@
 | [0890-find-and-replace-pattern](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0890-find-and-replace-pattern) |
 | [0907-sum-of-subarray-minimums](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0907-sum-of-subarray-minimums) |
 | [0946-validate-stack-sequences](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0946-validate-stack-sequences) |
+| [0973-k-closest-points-to-origin](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0973-k-closest-points-to-origin) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1019-next-greater-node-in-linked-list](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/1019-next-greater-node-in-linked-list) |
@@ -308,6 +309,7 @@
 | [0628-maximum-product-of-three-numbers](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0628-maximum-product-of-three-numbers) |
 | [0633-sum-of-square-numbers](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0633-sum-of-square-numbers) |
 | [0836-rectangle-overlap](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0836-rectangle-overlap) |
+| [0973-k-closest-points-to-origin](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0973-k-closest-points-to-origin) |
 | [1137-n-th-tribonacci-number](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/1137-n-th-tribonacci-number) |
 | [1227-airplane-seat-assignment-probability](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/1227-airplane-seat-assignment-probability) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
@@ -386,6 +388,7 @@
 | [0215-kth-largest-element-in-an-array](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0215-kth-largest-element-in-an-array) |
 | [0240-search-a-2d-matrix-ii](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0240-search-a-2d-matrix-ii) |
 | [0347-top-k-frequent-elements](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0347-top-k-frequent-elements) |
+| [0973-k-closest-points-to-origin](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0973-k-closest-points-to-origin) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -485,6 +488,7 @@
 | [0645-set-mismatch](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0645-set-mismatch) |
 | [0692-top-k-frequent-words](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0692-top-k-frequent-words) |
 | [0881-boats-to-save-people](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0881-boats-to-save-people) |
+| [0973-k-closest-points-to-origin](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0973-k-closest-points-to-origin) |
 | [1331-rank-transform-of-an-array](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/1331-rank-transform-of-an-array) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
@@ -614,6 +618,7 @@
 | [0347-top-k-frequent-elements](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0347-top-k-frequent-elements) |
 | [0692-top-k-frequent-words](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0692-top-k-frequent-words) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0703-kth-largest-element-in-a-stream) |
+| [0973-k-closest-points-to-origin](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0973-k-closest-points-to-origin) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [3066-minimum-operations-to-exceed-threshold-value-ii](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/3066-minimum-operations-to-exceed-threshold-value-ii) |
 ## Counting Sort
@@ -912,6 +917,7 @@
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0215-kth-largest-element-in-an-array) |
 | [0347-top-k-frequent-elements](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0347-top-k-frequent-elements) |
+| [0973-k-closest-points-to-origin](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0973-k-closest-points-to-origin) |
 ## Range Minimum/Maximum Query
 |  |
 | ------- |
@@ -921,6 +927,7 @@
 | ------- |
 | [0223-rectangle-area](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0223-rectangle-area) |
 | [0836-rectangle-overlap](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0836-rectangle-overlap) |
+| [0973-k-closest-points-to-origin](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0973-k-closest-points-to-origin) |
 ## Manacher
 |  |
 | ------- |
@@ -941,4 +948,8 @@
 |  |
 | ------- |
 | [0703-kth-largest-element-in-a-stream](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0703-kth-largest-element-in-a-stream) |
+## K-D Tree
+|  |
+| ------- |
+| [0973-k-closest-points-to-origin](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0973-k-closest-points-to-origin) |
 <!---LeetCode Topics End-->
