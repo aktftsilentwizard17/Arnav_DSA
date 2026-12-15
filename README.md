@@ -160,6 +160,7 @@
 | [0540-single-element-in-a-sorted-array](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0540-single-element-in-a-sorted-array) |
 | [0560-subarray-sum-equals-k](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0560-subarray-sum-equals-k) |
 | [0566-reshape-the-matrix](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0566-reshape-the-matrix) |
+| [0621-task-scheduler](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0621-task-scheduler) |
 | [0622-design-circular-queue](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0622-design-circular-queue) |
 | [0628-maximum-product-of-three-numbers](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0628-maximum-product-of-three-numbers) |
 | [0643-maximum-average-subarray-i](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0643-maximum-average-subarray-i) |
@@ -455,6 +456,7 @@
 | [0496-next-greater-element-i](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0496-next-greater-element-i) |
 | [0508-most-frequent-subtree-sum](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0508-most-frequent-subtree-sum) |
 | [0560-subarray-sum-equals-k](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0560-subarray-sum-equals-k) |
+| [0621-task-scheduler](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0621-task-scheduler) |
 | [0645-set-mismatch](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0645-set-mismatch) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0692-top-k-frequent-words](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0692-top-k-frequent-words) |
@@ -488,6 +490,7 @@
 | [0455-assign-cookies](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0455-assign-cookies) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0524-longest-word-in-dictionary-through-deleting](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0524-longest-word-in-dictionary-through-deleting) |
+| [0621-task-scheduler](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0621-task-scheduler) |
 | [0628-maximum-product-of-three-numbers](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0628-maximum-product-of-three-numbers) |
 | [0645-set-mismatch](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0645-set-mismatch) |
 | [0692-top-k-frequent-words](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0692-top-k-frequent-words) |
@@ -557,6 +560,7 @@
 | [0435-non-overlapping-intervals](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0435-non-overlapping-intervals) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [0455-assign-cookies](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0455-assign-cookies) |
+| [0621-task-scheduler](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0621-task-scheduler) |
 | [0678-valid-parenthesis-string](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0678-valid-parenthesis-string) |
 | [0860-lemonade-change](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0860-lemonade-change) |
 | [0881-boats-to-save-people](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0881-boats-to-save-people) |
@@ -601,6 +605,7 @@
 | [0229-majority-element-ii](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0229-majority-element-ii) |
 | [0347-top-k-frequent-elements](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0347-top-k-frequent-elements) |
 | [0387-first-unique-character-in-a-string](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0387-first-unique-character-in-a-string) |
+| [0621-task-scheduler](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0621-task-scheduler) |
 | [0692-top-k-frequent-words](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0692-top-k-frequent-words) |
 | [1267-count-servers-that-communicate](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/1267-count-servers-that-communicate) |
 | [1748-sum-of-unique-elements](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/1748-sum-of-unique-elements) |
@@ -622,6 +627,7 @@
 | [0023-merge-k-sorted-lists](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0023-merge-k-sorted-lists) |
 | [0215-kth-largest-element-in-an-array](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0215-kth-largest-element-in-an-array) |
 | [0347-top-k-frequent-elements](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0347-top-k-frequent-elements) |
+| [0621-task-scheduler](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0621-task-scheduler) |
 | [0692-top-k-frequent-words](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0692-top-k-frequent-words) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0703-kth-largest-element-in-a-stream) |
 | [0973-k-closest-points-to-origin](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0973-k-closest-points-to-origin) |
