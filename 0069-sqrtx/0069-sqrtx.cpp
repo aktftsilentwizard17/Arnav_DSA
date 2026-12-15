@@ -1,20 +1,23 @@
 class Solution {
 public:
     int mySqrt(int x) {
-        if(x<2) return x;
-        int low=1;
-        int high=x;
-        int ans=0;
-        while(low<=high){
-            int mid = low+(high-low)/2;
+        if(x==0||x==1){
+            return x;
+        }
+        int left=1,right=x;
+        int ans=right;
+
+        while(left<=right){
+            int mid=left+(right-left)/2;
             if(mid<=x/mid){
                 ans=mid;
-                low=mid+1;
+                left=mid+1;
             }
             else{
-                high=mid-1;
+                right=mid-1;
             }
         }
+
         return ans;
     }
 };
