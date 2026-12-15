@@ -960,4 +960,8 @@
 |  |
 | ------- |
 | [0973-k-closest-points-to-origin](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0973-k-closest-points-to-origin) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
