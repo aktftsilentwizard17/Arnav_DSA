@@ -462,6 +462,7 @@
 | [0560-subarray-sum-equals-k](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0560-subarray-sum-equals-k) |
 | [0621-task-scheduler](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0621-task-scheduler) |
 | [0645-set-mismatch](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0645-set-mismatch) |
+| [0652-find-duplicate-subtrees](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0652-find-duplicate-subtrees) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0692-top-k-frequent-words](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0692-top-k-frequent-words) |
 | [0890-find-and-replace-pattern](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0890-find-and-replace-pattern) |
@@ -775,6 +776,7 @@
 | [0508-most-frequent-subtree-sum](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0508-most-frequent-subtree-sum) |
 | [0543-diameter-of-binary-tree](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0543-diameter-of-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0572-subtree-of-another-tree) |
+| [0652-find-duplicate-subtrees](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0652-find-duplicate-subtrees) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [1267-count-servers-that-communicate](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/1267-count-servers-that-communicate) |
 ## Ternary Search
@@ -850,6 +852,7 @@
 | [0508-most-frequent-subtree-sum](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0508-most-frequent-subtree-sum) |
 | [0543-diameter-of-binary-tree](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0543-diameter-of-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0572-subtree-of-another-tree) |
+| [0652-find-duplicate-subtrees](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0652-find-duplicate-subtrees) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0700-search-in-a-binary-search-tree](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0701-insert-into-a-binary-search-tree) |
@@ -881,6 +884,7 @@
 | [0508-most-frequent-subtree-sum](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0508-most-frequent-subtree-sum) |
 | [0543-diameter-of-binary-tree](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0543-diameter-of-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0572-subtree-of-another-tree) |
+| [0652-find-duplicate-subtrees](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0652-find-duplicate-subtrees) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0700-search-in-a-binary-search-tree](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0701-insert-into-a-binary-search-tree) |
