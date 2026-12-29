@@ -168,6 +168,7 @@
 | [0643-maximum-average-subarray-i](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0643-maximum-average-subarray-i) |
 | [0645-set-mismatch](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0645-set-mismatch) |
 | [0692-top-k-frequent-words](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0692-top-k-frequent-words) |
+| [0695-max-area-of-island](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0695-max-area-of-island) |
 | [0704-binary-search](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0704-binary-search) |
 | [0735-asteroid-collision](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0739-daily-temperatures) |
@@ -604,6 +605,7 @@
 | [0240-search-a-2d-matrix-ii](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0240-search-a-2d-matrix-ii) |
 | [0463-island-perimeter](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0463-island-perimeter) |
 | [0566-reshape-the-matrix](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0566-reshape-the-matrix) |
+| [0695-max-area-of-island](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0695-max-area-of-island) |
 | [0867-transpose-matrix](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0867-transpose-matrix) |
 | [1260-shift-2d-grid](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/1260-shift-2d-grid) |
 | [1267-count-servers-that-communicate](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/1267-count-servers-that-communicate) |
@@ -710,6 +712,7 @@
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0128-longest-consecutive-sequence) |
+| [0695-max-area-of-island](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0695-max-area-of-island) |
 | [1267-count-servers-that-communicate](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/1267-count-servers-that-communicate) |
 ## Floyd's Cycle Finding Algorithm
 |  |
@@ -781,6 +784,7 @@
 | [0572-subtree-of-another-tree](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0572-subtree-of-another-tree) |
 | [0652-find-duplicate-subtrees](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0652-find-duplicate-subtrees) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0653-two-sum-iv-input-is-a-bst) |
+| [0695-max-area-of-island](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0695-max-area-of-island) |
 | [1267-count-servers-that-communicate](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/1267-count-servers-that-communicate) |
 ## Ternary Search
 |  |
@@ -906,6 +910,7 @@
 | [0226-invert-binary-tree](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0226-invert-binary-tree) |
 | [0463-island-perimeter](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0463-island-perimeter) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0653-two-sum-iv-input-is-a-bst) |
+| [0695-max-area-of-island](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/0695-max-area-of-island) |
 | [1267-count-servers-that-communicate](https://github.com/aktftsilentwizard17/Arnav_DSA/tree/master/1267-count-servers-that-communicate) |
 ## Queue
 |  |
